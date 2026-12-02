@@ -7,20 +7,26 @@
   <title>Esmanur Ak — Software & Backend Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
+  <!-- Arka Plan Renkli Işık Hüzmeleri -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="bg-glow glow-3"></div>
+
   <header>
     <div class="nav-container">
-      <a href="#" class="logo">Esmanur Ak<span>.</span></a>
+      <a href="#" class="logo">Esmanur<span>.dev</span></a>
       <div class="nav-right">
         <nav class="nav-links">
+          <a href="#about" data-i18n="nav.about">Hakkımda</a>
           <a href="#experience" data-i18n="nav.experience">Deneyim</a>
           <a href="#projects" data-i18n="nav.projects">Projeler</a>
-          <a href="#skills" data-i18n="nav.skills">Beceriler</a>
-          <a href="#education" data-i18n="nav.education">Eğitim</a>
+          <a href="#skills" data-i18n="nav.skills">Yığın</a>
+          <a href="#contact" data-i18n="nav.contact">İletişim</a>
         </nav>
         <div class="lang-toggle" role="group" aria-label="Language Switcher">
           <button class="lang-btn active" id="btn-tr" data-lang="tr">TR</button>
@@ -35,58 +41,115 @@
     <section class="hero">
       <div class="status-badge">
         <span class="status-dot"></span>
-        <span data-i18n="hero.badge">Bilgisayar Mühendisliği 3. Sınıf • Kütahya, TR</span>
+        <span data-i18n="hero.badge">2027 Yaz Stajı & İş Birliklerine Açık • Kütahya, TR</span>
       </div>
-      <h1>Esmanur Ak</h1>
-      <p class="subtitle" data-i18n="hero.subtitle">Backend & Veri Odaklı Yazılım Geliştirici</p>
-      <p data-i18n="hero.summary">
-        Kütahya Sağlık Bilimleri Üniversitesi'nde 3. sınıf Bilgisayar Mühendisliği öğrencisiyim. Backend geliştirme, ASP.NET Core mimarisi, ilişkisel veritabanları ve modern web teknolojileri üzerine odaklanıyorum. Algoritmalar, veri yapıları ve modern yazılım mimarileri konusundaki teorik temelimi uçtan uca üretime dönüştürüyorum.
+      <h1>
+        <span data-i18n="hero.greeting">Merhaba, ben</span>
+        <span class="gradient-text">Esmanur Ak.</span>
+      </h1>
+      <p class="subtitle" data-i18n="hero.subtitle">Backend Sistemleri & Veri Odaklı Yazılım Geliştirici</p>
+      <p class="hero-desc" data-i18n="hero.summary">
+        Kütahya Sağlık Bilimleri Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. ASP.NET Core mimarisi, ilişkisel veritabanları ve modern web teknolojileriyle ölçeklenebilir sistemler inşa ediyor; veri yapıları ve algoritmalar temelimi gerçek dünya ürünlerine dönüştürüyorum.
       </p>
+
       <div class="hero-actions">
-        <a href="mailto:esmanurhavinak@gmail.com" class="btn btn-primary" data-i18n="hero.contact">İletişime Geç</a>
+        <a href="#projects" class="btn btn-primary" data-i18n="hero.explore">Projeleri İncele ✨</a>
         <a href="Esmanur_Ak_Ozgecmis.pdf" download class="btn" data-i18n="hero.cv">CV İndir (PDF)</a>
         <a href="https://github.com/esmanur-ak" target="_blank" rel="noopener" class="btn">GitHub</a>
         <a href="https://linkedin.com/in/esmanur-ak-b867a4385" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+      </div>
+
+      <!-- Hızlı Metrik Kartları -->
+      <div class="stats-grid">
+        <div class="stat-card stat-indigo">
+          <span class="stat-num">3.24</span>
+          <span class="stat-label" data-i18n="stat.gpa">GANO / 4.00 (3. Sınıf)</span>
+        </div>
+        <div class="stat-card stat-purple">
+          <span class="stat-num">5+</span>
+          <span class="stat-label" data-i18n="stat.projects">Canlı & Açık Kaynak Proje</span>
+        </div>
+        <div class="stat-card stat-teal">
+          <span class="stat-num">2</span>
+          <span class="stat-label" data-i18n="stat.exp">Kurumsal & Canlı Ürün Deneyimi</span>
+        </div>
+        <div class="stat-card stat-pink">
+          <span class="stat-num">4</span>
+          <span class="stat-label" data-i18n="stat.certs">Teknik Sertifika (2026)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & ENGINEERING MINDSET -->
+    <section id="about">
+      <div class="section-label label-purple" data-i18n="about.label">01 / Hikaye & Yaklaşım</div>
+      <h2 class="section-title" data-i18n="about.title">Mühendislik Yaklaşımım</h2>
+      <div class="about-grid">
+        <div class="card about-main">
+          <p data-i18n="about.p1">
+            Yazılım geliştirmeye yalnızca kod yazmak olarak değil, verinin kaynağından kullanıcı arayüzüne kadar uzanan yolculuğunu tasarlamak olarak bakıyorum. Üniversitedeki algoritma analizi, ağaçlar, graflar ve veri yapıları birikimimi; N-Katmanlı mimari ve temiz veritabanı tasarımlarıyla birleştiriyorum.
+          </p>
+          <p data-i18n="about.p2">
+            Batman Belediyesi Bilgi İşlem Müdürlüğü'ndeki stajımda kurumsal ağ yönetimini merkezileştiren bir backend sistemi geliştirirken; CodeBots Bilişim Akademi'de sıfırdan bir eğitim platformunu tasarlayıp canlı sunucuda yayına alarak uçtan uca ürün sorumluluğu üstlendim. Aynı zamanda KSBÜ TEKNOFEST topluluğunda kurumsal iletişim süreçlerinde aktif rol alıyorum.
+          </p>
+        </div>
+        <div class="about-highlights">
+          <div class="mini-card mini-indigo">
+            <h3 data-i18n="about.h1.title">🏗️ Temiz Mimari</h3>
+            <p data-i18n="about.h1.desc">N-Katmanlı yapı, EF Core Code-First ve rol tabanlı güvenlik (RBAC) standartları.</p>
+          </div>
+          <div class="mini-card mini-teal">
+            <h3 data-i18n="about.h2.title">🗄️ Veri & Performans</h3>
+            <p data-i18n="about.h2.desc">PostgreSQL ve MySQL üzerinde ilişkisel veri modelleme ve sorgu optimizasyonu.</p>
+          </div>
+          <div class="mini-card mini-pink">
+            <h3 data-i18n="about.h3.title">🚀 Uçtan Uca Yayın</h3>
+            <p data-i18n="about.h3.desc">cPanel, SSL, DNS yapılandırması ve teknik SEO ile sıfırdan canlıya alma.</p>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- EXPERIENCE -->
     <section id="experience">
-      <div class="section-label" data-i18n="exp.label">01 / Kariyer</div>
-      <h2 class="section-title" data-i18n="exp.title">Deneyim</h2>
+      <div class="section-label label-indigo" data-i18n="exp.label">02 / Kariyer</div>
+      <h2 class="section-title" data-i18n="exp.title">Deneyim & Sorumluluklar</h2>
       <div class="timeline">
-        <article class="card">
+        <article class="card exp-card exp-indigo">
           <div class="card-header">
             <div>
               <h3 class="card-title" data-i18n="exp.batman.role">Yazılım Geliştirme Stajyeri</h3>
               <div class="card-org" data-i18n="exp.batman.org">Batman Belediyesi — Bilgi İşlem Müdürlüğü</div>
             </div>
-            <span class="card-date" data-i18n="exp.batman.date">Temmuz – Ağustos 2026</span>
+            <span class="card-date badge-indigo" data-i18n="exp.batman.date">Temmuz – Ağustos 2026</span>
           </div>
-          <p class="card-desc" data-i18n="exp.batman.desc">
-            Kurum içi ağ cihazları ve IP yapılandırmalarını merkezi bir panelden yönetmek amacıyla geliştirilen IP Groups Yönetim Sistemi projesinde backend geliştirici olarak yer aldım. N-Katmanlı mimari desenini benimseyerek ASP.NET Core MVC ve C# ile servis katmanlarını kurguladım. PostgreSQL üzerinde ilişkisel veri modelini tasarlayıp Entity Framework Core Code-First/Migration yaklaşımlarını ve ASP.NET Core Identity ile rol tabanlı erişim kontrolünü (RBAC) hayata geçirdim.
-          </p>
+          <ul class="exp-list">
+            <li data-i18n="exp.batman.b1">Kurum içi ağ cihazları ve IP yapılandırmalarını yöneten IP Groups Yönetim Sistemi'nde N-Katmanlı mimariyle ASP.NET Core MVC ve C# servis katmanlarını geliştirdim.</li>
+            <li data-i18n="exp.batman.b2">PostgreSQL üzerinde ilişkisel veritabanı modelini tasarlayıp Entity Framework Core Code-First ve Migration süreçlerini yürüttüm.</li>
+            <li data-i18n="exp.batman.b3">ASP.NET Core Identity ile rol tabanlı erişim kontrolü (RBAC) kurguladım ve GitHub üzerinde branch/code review süreçlerinde yer aldım.</li>
+          </ul>
           <div class="tags">
             <span class="tag">ASP.NET Core MVC</span>
             <span class="tag">C#</span>
             <span class="tag">PostgreSQL</span>
             <span class="tag">EF Core</span>
-            <span class="tag">RBAC / Identity</span>
-            <span class="tag">Git & GitHub</span>
+            <span class="tag">Identity / RBAC</span>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card exp-card exp-teal">
           <div class="card-header">
             <div>
               <h3 class="card-title" data-i18n="exp.codebots.role">Web Geliştirici</h3>
               <div class="card-org">CodeBots Bilişim Akademi</div>
             </div>
-            <span class="card-date" data-i18n="exp.codebots.date">Temmuz – Ağustos 2026</span>
+            <span class="card-date badge-teal" data-i18n="exp.codebots.date">Temmuz – Ağustos 2026</span>
           </div>
-          <p class="card-desc" data-i18n="exp.codebots.desc">
-            Akademi için kurumsal web platformunu tasarımdan yayına kadar bağımsız olarak geliştirdim. Node.js, Express.js ve MySQL mimarisi üzerinde dinamik içerik ve kullanıcı akışlarını yöneten backend altyapısını oluşturdum. cPanel üzerinde hosting, DNS ve SSL sertifikasyon yapılandırmalarını tamamlayarak canlıya alma (deployment) ve Google Search Console teknik SEO optimizasyonlarını yürüttüm.
-          </p>
+          <ul class="exp-list">
+            <li data-i18n="exp.codebots.b1">Akademi için kurumsal web platformunu arayüz tasarımından canlı yayına kadar bağımsız olarak geliştirdim.</li>
+            <li data-i18n="exp.codebots.b2">Node.js, Express.js ve MySQL altyapısı üzerinde dinamik içerik, sertifika üretimi ve kullanıcı akışlarını kodladım.</li>
+            <li data-i18n="exp.codebots.b3">cPanel üzerinde hosting, DNS ve Let's Encrypt SSL ayarlarını tamamlayıp Google Search Console teknik SEO optimizasyonlarını gerçekleştirdim.</li>
+          </ul>
           <div class="tags">
             <span class="tag">Node.js</span>
             <span class="tag">Express.js</span>
@@ -100,14 +163,27 @@
 
     <!-- PROJECTS -->
     <section id="projects">
-      <div class="section-label" data-i18n="proj.label">02 / Üretim</div>
-      <h2 class="section-title" data-i18n="proj.title">Öne Çıkan Projeler</h2>
+      <div class="section-header-flex">
+        <div>
+          <div class="section-label label-pink" data-i18n="proj.label">03 / Üretim</div>
+          <h2 class="section-title" style="margin-bottom: 0;" data-i18n="proj.title">Seçilmiş Projeler</h2>
+        </div>
+        <!-- Kategori Filtreleri -->
+        <div class="filter-group" role="group">
+          <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Tümü</button>
+          <button class="filter-btn" data-filter="backend" data-i18n="filter.backend">Backend & Veri</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filter.web">Web & Frontend</button>
+        </div>
+      </div>
+
       <div class="projects-grid">
-        <article class="card project-card">
+        <!-- Proje 1 -->
+        <article class="card project-card accent-top-indigo" data-category="backend">
           <div>
+            <span class="proj-cat cat-indigo">Backend & Enterprise</span>
             <h3 class="card-title" data-i18n="proj.ip.title">IP Groups Yönetim Sistemi</h3>
             <p class="card-desc card-desc-sm" data-i18n="proj.ip.desc">
-              Kurumsal ağ envanteri ve IP bloklarının takibi için N-Katmanlı mimari, rol tabanlı yetkilendirme ve PostgreSQL veritabanı ile geliştirilen web yönetim sistemi.
+              Kurumsal ağ envanteri ve IP bloklarının takibi için N-Katmanlı mimari, rol tabanlı yetkilendirme ve PostgreSQL veritabanı ile geliştirilen yönetim sistemi.
             </p>
             <div class="tags">
               <span class="tag">ASP.NET Core</span>
@@ -116,15 +192,18 @@
             </div>
           </div>
           <div class="project-links">
-            <a href="https://github.com/esmanur-ak/IpGroups" target="_blank" rel="noopener">GitHub →</a>
+            <button type="button" class="detail-btn" data-project="ipgroups" data-i18n="proj.details">Mimari Detay →</button>
+            <a href="https://github.com/esmanur-ak/IpGroups" target="_blank" rel="noopener">GitHub ↗</a>
           </div>
         </article>
 
-        <article class="card project-card">
+        <!-- Proje 2 -->
+        <article class="card project-card accent-top-teal" data-category="backend web">
           <div>
+            <span class="proj-cat cat-teal">Full-Stack & Live</span>
             <h3 class="card-title">CodeBots Bilişim Akademi</h3>
             <p class="card-desc card-desc-sm" data-i18n="proj.cb.desc">
-              Dinamik içerik yönetimi, veritabanı entegrasyonu, SSL güvenliği ve arama motoru optimizasyonuna sahip canlı kurumsal eğitim platformu.
+              Dinamik içerik yönetimi, MySQL veritabanı, PDF sertifika modülü, SSL güvenliği ve SEO altyapısına sahip canlı kurumsal eğitim platformu.
             </p>
             <div class="tags">
               <span class="tag">Node.js</span>
@@ -133,12 +212,34 @@
             </div>
           </div>
           <div class="project-links">
-            <a href="https://codebotsbilisimakademi.com" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site →</a>
+            <button type="button" class="detail-btn" data-project="codebots" data-i18n="proj.details">Mimari Detay →</button>
+            <a href="https://codebotsbilisimakademi.com" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site ↗</a>
           </div>
         </article>
 
-        <article class="card project-card">
+        <!-- Proje 3 -->
+        <article class="card project-card accent-top-purple" data-category="backend">
           <div>
+            <span class="proj-cat cat-purple">Data Scraping & API</span>
+            <h3 class="card-title" data-i18n="proj.scrape.title">Güzellik Merkezi Veri & Harita Platformu</h3>
+            <p class="card-desc card-desc-sm" data-i18n="proj.scrape.desc">
+              Playwright ile otomatik veri kazıma (web scraping) yaparak konum, puan ve iletişim verilerini PostgreSQL'de yapılandıran ASP.NET Core uygulaması.
+            </p>
+            <div class="tags">
+              <span class="tag">ASP.NET Core</span>
+              <span class="tag">Playwright</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <button type="button" class="detail-btn" data-project="scraper" data-i18n="proj.details">Mimari Detay →</button>
+          </div>
+        </article>
+
+        <!-- Proje 4 -->
+        <article class="card project-card accent-top-pink" data-category="web">
+          <div>
+            <span class="proj-cat cat-pink">WebRTC & Real-Time</span>
             <h3 class="card-title">DevRacer</h3>
             <p class="card-desc card-desc-sm" data-i18n="proj.dr.desc">
               WebRTC / PeerJS altyapısı ile sunucu maliyeti olmadan eşler arası (P2P) gerçek zamanlı 1v1 kod yazma hızı yarışması sunan web uygulaması.
@@ -146,28 +247,32 @@
             <div class="tags">
               <span class="tag">JavaScript</span>
               <span class="tag">PeerJS</span>
-              <span class="tag">HTML5 / CSS3</span>
-            </div>
-          </div>
-          <div class="project-links">
-            <a href="https://devracer.netlify.app" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site →</a>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div>
-            <h3 class="card-title" data-i18n="proj.ec.title">E-Ticaret Web Arayüzü</h3>
-            <p class="card-desc card-desc-sm" data-i18n="proj.ec.desc">
-              Modüler Vanilla JavaScript, dinamik sepet yönetimi, LocalStorage veri kalıcılığı ve duyarlı (responsive) tasarıma sahip e-ticaret ön yüz uygulaması.
-            </p>
-            <div class="tags">
-              <span class="tag">Modular JS</span>
-              <span class="tag">Glide.js</span>
               <span class="tag">LocalStorage</span>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://ecommerce-esmanur.netlify.app" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site →</a>
+            <button type="button" class="detail-btn" data-project="devracer" data-i18n="proj.details">Mimari Detay →</button>
+            <a href="https://devracer.netlify.app" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site ↗</a>
+          </div>
+        </article>
+
+        <!-- Proje 5 -->
+        <article class="card project-card accent-top-amber" data-category="web">
+          <div>
+            <span class="proj-cat cat-amber">Frontend Architecture</span>
+            <h3 class="card-title" data-i18n="proj.ec.title">E-Ticaret Web Arayüzü</h3>
+            <p class="card-desc card-desc-sm" data-i18n="proj.ec.desc">
+              Modüler Vanilla JavaScript, dinamik sepet durumu yönetimi, LocalStorage kalıcılığı ve duyarlı tasarıma sahip e-ticaret ön yüz uygulaması.
+            </p>
+            <div class="tags">
+              <span class="tag">Modular JS</span>
+              <span class="tag">Glide.js</span>
+              <span class="tag">HTML5 / CSS3</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <button type="button" class="detail-btn" data-project="ecommerce" data-i18n="proj.details">Mimari Detay →</button>
+            <a href="https://ecommerce-esmanur.netlify.app" target="_blank" rel="noopener" data-i18n="proj.live">Canlı Site ↗</a>
           </div>
         </article>
       </div>
@@ -175,15 +280,15 @@
 
     <!-- SKILLS -->
     <section id="skills">
-      <div class="section-label" data-i18n="skills.label">03 / Teknoloji Yığını</div>
-      <h2 class="section-title" data-i18n="skills.title">Teknik Beceriler</h2>
+      <div class="section-label label-teal" data-i18n="skills.label">04 / Teknoloji Yığını</div>
+      <h2 class="section-title" data-i18n="skills.title">Teknik Beceriler & Akademik</h2>
       <div class="skills-grid">
         <div class="card skill-box">
-          <h3 data-i18n="skills.langs">Programlama Dilleri</h3>
+          <h3 data-i18n="skills.langs">💻 Programlama Dilleri</h3>
           <div class="tags">
-            <span class="tag">C#</span>
-            <span class="tag">Python</span>
-            <span class="tag">Java</span>
+            <span class="tag tag-indigo">C#</span>
+            <span class="tag tag-indigo">Python</span>
+            <span class="tag tag-indigo">Java</span>
             <span class="tag">C++</span>
             <span class="tag">C</span>
             <span class="tag">JavaScript</span>
@@ -191,60 +296,56 @@
         </div>
 
         <div class="card skill-box">
-          <h3 data-i18n="skills.db">Veritabanı & Backend</h3>
+          <h3 data-i18n="skills.db">🗄️ Veritabanı & Backend</h3>
           <div class="tags">
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">MySQL</span>
-            <span class="tag">SQL</span>
-            <span class="tag">ASP.NET Core</span>
+            <span class="tag tag-teal">PostgreSQL</span>
+            <span class="tag tag-teal">MySQL</span>
+            <span class="tag tag-teal">ASP.NET Core</span>
             <span class="tag">Node.js</span>
             <span class="tag">Express.js</span>
+            <span class="tag">SQL</span>
           </div>
         </div>
 
         <div class="card skill-box">
-          <h3 data-i18n="skills.cs">Veri Yapıları & Algoritmalar</h3>
+          <h3 data-i18n="skills.cs">🧠 Veri Yapıları & Algoritmalar</h3>
           <div class="tags">
-            <span class="tag" data-i18n="skills.algo1">Algoritma Analizi</span>
-            <span class="tag" data-i18n="skills.algo2">Ağaçlar & Graflar</span>
+            <span class="tag tag-purple" data-i18n="skills.algo1">Algoritma Analizi</span>
+            <span class="tag tag-purple" data-i18n="skills.algo2">Ağaçlar & Graflar</span>
             <span class="tag" data-i18n="skills.algo3">Bağlı Listeler</span>
             <span class="tag" data-i18n="skills.algo4">Yığın & Kuyruk</span>
           </div>
         </div>
 
         <div class="card skill-box">
-          <h3 data-i18n="skills.tools">Geliştirme Araçları</h3>
+          <h3 data-i18n="skills.tools">🛠️ Araçlar & Ortamlar</h3>
           <div class="tags">
             <span class="tag">Visual Studio</span>
             <span class="tag">VS Code</span>
             <span class="tag">PyCharm</span>
             <span class="tag">NetBeans</span>
-            <span class="tag">Git / GitHub</span>
+            <span class="tag">Git & GitHub</span>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- EDUCATION & CERTIFICATES -->
-    <section id="education">
-      <div class="section-label" data-i18n="edu.label">04 / Akademik & Yetkinlik</div>
-      <h2 class="section-title" data-i18n="edu.title">Eğitim & Sertifikalar</h2>
-      <div class="two-col">
+      <!-- Eğitim & Sertifikalar -->
+      <div class="two-col" style="margin-top: 1.5rem;">
         <div class="card">
           <div class="card-header">
             <div>
               <h3 class="card-title" data-i18n="edu.degree">Bilgisayar Mühendisliği (Lisans)</h3>
               <div class="card-org" data-i18n="edu.uni">Kütahya Sağlık Bilimleri Üniversitesi</div>
             </div>
-            <span class="card-date" data-i18n="edu.date">2024 – Devam Ediyor</span>
+            <span class="card-date badge-purple" data-i18n="edu.date">2024 – Devam Ediyor</span>
           </div>
           <p class="card-desc" data-i18n="edu.gpa">
             Üçüncü sınıf öğrencisi • GANO: 3.24 / 4.00
           </p>
           <div class="edu-langs-wrap">
-            <h4 class="edu-langs-title" data-i18n="edu.langTitle">Diller</h4>
+            <h4 class="edu-langs-title" data-i18n="edu.langTitle">Diller & Topluluk</h4>
             <p class="edu-langs-text" data-i18n="edu.langs">
-              Türkçe (Ana Dil) • İngilizce (Profesyonel Çalışma Yetkinliği)
+              Türkçe (Ana Dil) • İngilizce (Profesyonel Çalışma Yetkinliği) • KSBÜ TEKNOFEST Kurumsal İletişim Komitesi
             </p>
           </div>
         </div>
@@ -272,12 +373,54 @@
         </div>
       </div>
     </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="contact-section">
+      <div class="contact-card">
+        <div class="status-badge" style="margin-bottom: 1rem;">
+          <span class="status-dot"></span>
+          <span data-i18n="contact.badge">Yeni Fırsatlara Açık</span>
+        </div>
+        <h2 class="contact-title" data-i18n="contact.title">Birlikte Üretelim & Tanışalım</h2>
+        <p class="contact-desc" data-i18n="contact.desc">
+          Backend geliştirme, veri mühendisliği projeleri veya 2027 yaz dönemi staj fırsatları için bana her zaman ulaşabilirsin. Kahve eşliğinde teknik sohbetlere ve yeni projelere açığım!
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:esmanurhavinak@gmail.com" class="btn btn-primary" data-i18n="contact.mailBtn">E-posta Gönder ✉️</a>
+          <button type="button" id="copy-email-btn" class="btn" data-i18n="contact.copyBtn">Mail Adresini Kopyala</button>
+          <a href="https://linkedin.com/in/esmanur-ak-b867a4385" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+          <a href="https://github.com/esmanur-ak" target="_blank" rel="noopener" class="btn">GitHub</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer>
     <span>© 2026 Esmanur Ak</span>
     <span>esmanurhavinak@gmail.com • Kütahya, TR</span>
   </footer>
+
+  <!-- PROJE DETAY PENCERESİ (MODAL) -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <span class="proj-cat cat-indigo" id="modal-category">Kategori</span>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Kapat">✕</button>
+      </div>
+      <h3 class="modal-title" id="modal-title">Proje Başlığı</h3>
+      <div class="modal-body">
+        <div class="modal-block">
+          <h4 data-i18n="modal.problemTitle">🎯 Çözülen Problem</h4>
+          <p id="modal-problem"></p>
+        </div>
+        <div class="modal-block">
+          <h4 data-i18n="modal.archTitle">⚙️ Mimari & Teknik Çözüm</h4>
+          <p id="modal-arch"></p>
+        </div>
+        <div class="tags" id="modal-tags" style="margin-top: 1rem;"></div>
+      </div>
+    </div>
+  </div>
 
   <script src="translations.js"></script>
   <script src="main.js"></script>
